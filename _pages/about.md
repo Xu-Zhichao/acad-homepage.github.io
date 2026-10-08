@@ -58,7 +58,7 @@ redirect_from:
 
 # Academic Services (Peer Reviewer)
 - **Soil and agriculture:** *Biochar*. *Soil Biology and Biochemistry*. *Applied Soil Ecology*. *Field Crops Research*. *Agricultural Water Management*. *Journal of Soils and Sediments*.
-- **Environmental science and engineering:** *Bioresource Technology*. *Journal of Environmental Management*. *Chemosphere*. 
+- **Environmental science and engineering:** *Bioresource Technology*. *Journal of Environmental Management*. *Chemosphere*. *Environmental Geochemistry and Health*.
 - **Ecological modelling and assessment:** *Ecological Indicators*. *Carbon Research*. *Carbon Balance and Management*.
 
 # Contact
