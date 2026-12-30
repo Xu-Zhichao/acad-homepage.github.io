@@ -51,7 +51,7 @@ redirect_from:
 
 # Conferences
 - The 23rd World Congress of Soil Science, Nanjing, China, 2026, **Oral Presentation**.
-- EGU General Assembly 2026 (EGU26), Vienna, Austria, 2026, **Oral Presentation**.
+- EGU General Assembly 2026 (EGU26), Vienna, Austria, 2026, **Oral Presentation** *Postdoctoral International Exchange Program (Academic Exchange Grant)*.
 - 13th Plenary Assembly of the Global Soil Partnership-Plenary assembly, FAO, 2025, Participant.
 - AI in national research ecosystems progress challenges and lessons learned, ISC, 2025, Participant.
 - The 18th IWA Conference on Sustainable Sludge Management, Beijing, 2024, **Oral Presentation**.
